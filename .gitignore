@@ -1,0 +1,6 @@
+build/
+Payload/
+*.ipa
+*.xcodeproj/
+CosmoDiner/Info.plist
+.DS_Store
